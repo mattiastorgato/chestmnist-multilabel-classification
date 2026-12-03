@@ -14,6 +14,8 @@ This project systematically evaluates convolutional architectures of increasing 
 │   ├── 01_eda_and_baseline.ipynb          # Exploratory Data Analysis & Baseline CNN
 │   ├── 02_ablation_study.ipynb            # Training & validation of ResNet, MS-ResNet, and A3Net
 │   └── 03_test_evaluation_and_gradcam.ipynb # Final test-set evaluation, bootstrap & Grad-CAM demos
+│   └── results224                         # test using the 224x224 pixel dataset
+│   └── study-with-224-dataset             # Final test-set evaluation using the 224x224 pixel dataset
 ├── models/                                # Saved Keras models (.keras)
 │   ├── baseline.keras
 │   ├── model_resnet.keras
